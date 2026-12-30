@@ -29,7 +29,7 @@
     }
   },
   "bin": {
-    "elysia-armor": "./dist/cli.js"
+    "elysia-armor": "dist/cli.js"
   },
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
