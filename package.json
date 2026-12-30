@@ -1,6 +1,6 @@
 {
   "name": "elysia-armor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Finds what your Elysia API forgot: other people's records, inputs that crash it, errors that leak.",
   "license": "MIT",
   "repository": {
