@@ -184,6 +184,12 @@ docker run -d -p 5432:5432 -e POSTGRES_PASSWORD=armor postgres:18-alpine
 TEST_DATABASE_URL=postgres://postgres:armor@localhost:5432/postgres bun run check
 ```
 
+A release is a version tag; CI checks it, publishes it to npm and writes the release notes:
+
+```sh
+npm version patch && git push --follow-tags
+```
+
 ## License
 
 [MIT](LICENSE)
