@@ -1,0 +1,8 @@
+export { describeRequest } from './failure.ts'
+export type { FailedError, FailedRequest, Failure, RecordedRequest } from './failure.ts'
+export { findFailure } from './replay.ts'
+export type { FoundFailure } from './replay.ts'
+export { serve } from './serve.ts'
+export type { ServedApp, ServeOptions } from './serve.ts'
+export { wordsOf } from './words.ts'
+export type { DescribedApp } from './words.ts'

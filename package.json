@@ -1,0 +1,66 @@
+{
+  "name": "elysia-armor",
+  "version": "0.1.0",
+  "description": "Finds what your Elysia API forgot: other people's records, inputs that crash it, errors that leak.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/berkinory/elysia-armor.git"
+  },
+  "homepage": "https://github.com/berkinory/elysia-armor#readme",
+  "bugs": "https://github.com/berkinory/elysia-armor/issues",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./plugin": {
+      "types": "./dist/plugin.d.ts",
+      "default": "./dist/plugin.js"
+    },
+    "./test": {
+      "types": "./dist/test/index.d.ts",
+      "default": "./dist/test/index.js"
+    }
+  },
+  "bin": {
+    "elysia-armor": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepack": "bun run build",
+    "typecheck": "tsc -p .",
+    "format": "bun fmt",
+    "lint": "oxlint",
+    "test": "bun test",
+    "check": "bun fmt --check && oxlint && tsc -p . && bun test"
+  },
+  "engines": {
+    "bun": ">=1.3.0"
+  },
+  "peerDependencies": {
+    "elysia": ">=1.4.0 || ^2.0.0-rc.0"
+  },
+  "devDependencies": {
+    "@elysia/eden": "2.0.0-rc.2",
+    "@types/bun": "1.5.0",
+    "elysia": "2.0.0-rc.13",
+    "elysia-1": "npm:elysia@1.4.34",
+    "oxlint": "1.100.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "typescript": "7.1.2"
+  },
+  "keywords": [
+    "elysia",
+    "bun",
+    "testing",
+    "security",
+    "authorization",
+    "fuzzing"
+  ]
+}
